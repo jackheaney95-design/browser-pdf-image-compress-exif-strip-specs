@@ -1,0 +1,11 @@
+{
+  "name": "browser-pdf-image-compress-exif-strip-specs",
+  "version": "1.0.0",
+  "description": "CC0 reference: pure-TypeScript JPEG APP1/EXIF (incl. GPS) parser, writer and lossless stripper, PNG tEXt/iTXt/zTXt/eXIf chunk parser and stripper, WebP RIFF metadata stripper, and browser-local image / PDF compression sizing specs (from ShrinkDrop by CrispSuite).",
+  "license": "CC0-1.0",
+  "type": "module",
+  "private": true,
+  "homepage": "https://shrinkdrop.crispsuite.com",
+  "scripts": { "test": "bun test" },
+  "dependencies": { "fflate": "^0.8.2" }
+}
